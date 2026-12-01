@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>E-Pact: Employee &amp; Employer Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== HEADER ===== -->
+<header><div class="w nb">
+<a class="logo" href="#home">E-Pact<span>.</span></a>
+<button class="bg" id="bg" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="Main"><ul>
+<li><a class="l" href="#home">Home</a></li><li><a class="l" href="#about">About Us</a></li><li><a class="l" href="#modules">Modules</a></li><li><a class="l" href="#pricing">Pricing</a></li><li><a class="l" href="#faqs">FAQs</a></li><li><a class="l" href="#contact">Contact</a></li></ul>
+<div class="act m"><button class="btn o" data-open="login">Log in</button><button class="btn" data-open="signup">Sign up</button></div></nav>
+<div class="act"><button class="btn o" data-open="login">Log in</button><button class="btn" data-open="signup">Sign up</button></div>
+</div></header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero" id="home"><div class="w hg">
+<div><span class="tag">Employee &amp; employer management</span>
+<h1>Employee records, <em>simplified.</em></h1>
+<p class="mu">E-Pact replaces manual paperwork with one secure place for profiles, documents, leave and attendance, built for growing organizations.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn" data-open="signup">Get started</button><a class="btn o" href="#modules">Explore modules</a></div></div>
+<div class="mock" aria-hidden="true"><b>Document verification</b>
+<div class="r"><span>Offer letter</span><span class="pl pe">Pending</span></div>
+<div class="r"><span>NDA</span><span class="pl ok">Approved</span></div>
+<div class="r"><span>Aadhar card</span><span class="pl no">Rejected</span></div>
+<div class="r"><span>Leave request</span><span class="pl pe">Pending</span></div></div>
+</div></section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about"><div class="w"><div class="sh rv"><h2>About E-Pact</h2><p class="mu">E-Pact was built to simplify record keeping for large organizations and to fix the problems of manual systems. Our mission is simple: help any organization keep its employee information accurate, organized and secure.</p></div>
+<div class="grid">
+<div class="card rv"><div class="ic">01</div><h3>Our purpose</h3><p class="mu">One system of record for employers and employees, replacing scattered files and spreadsheets.</p></div>
+<div class="card rv"><div class="ic">02</div><h3>Our mission</h3><p class="mu">Make HR admin fast, transparent and paperless for every organization.</p></div>
+<div class="card rv"><div class="ic">03</div><h3>Our promise</h3><p class="mu">Your data stays protected, with clear rules for admins and employees.</p></div></div></div></section>
+
+<!-- ===== MODULES (services) ===== -->
+<section id="modules" style="background:var(--sf)"><div class="w"><div class="sh rv"><h2>Modules for both sides</h2><p class="mu">Every account gets a dashboard made for its role.</p></div>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="employer">Employer</button><button role="tab" aria-selected="false" data-t="employee">Employee</button></div>
+<p class="mu" id="tl" style="margin-bottom:20px"></p><div class="grid" id="mods"></div></div></section>
+
+<!-- ===== FEATURES & BENEFITS ===== -->
+<section id="features"><div class="w"><div class="sh rv"><h2>Why teams choose E-Pact</h2></div>
+<div class="grid">
+<div class="card rv"><div class="ic">✓</div><h3>Document workflow</h3><p class="mu">Send NDAs and offer letters, then review, verify and approve uploads.</p></div>
+<div class="card rv"><div class="ic">⏱</div><h3>Leave &amp; attendance</h3><p class="mu">Apply, approve and track leave. See attendance logs and reports.</p></div>
+<div class="card rv"><div class="ic">🔔</div><h3>Clear communication</h3><p class="mu">Company announcements that employees can mark as read.</p></div>
+<div class="card rv"><div class="ic">🔒</div><h3>Secure by design</h3><p class="mu">Role-based access, secure login and protected payments.</p></div></div>
+<div class="sh rv" style="margin:56px 0 24px"><h2>Get started in four steps</h2></div>
+<div class="grid st"><div class="card rv"><h3>Log in or sign up</h3><p class="mu">Register as an employee or an employer.</p></div><div class="card rv"><h3>Review plans</h3><p class="mu">Compare features and pricing.</p></div><div class="card rv"><h3>Pay securely</h3><p class="mu">Complete payment through a secure gateway.</p></div><div class="card rv"><h3>Start managing</h3><p class="mu">Open your dashboard and go.</p></div></div></div></section>
+
+<!-- ===== PRICING ===== -->
+<section id="pricing" style="background:var(--sf)"><div class="w"><div class="sh rv"><h2>Simple pricing</h2><p class="mu">Sample plans. Edit names and prices in the HTML.</p></div>
+<div class="grid">
+<div class="card rv"><h3>Starter</h3><div class="price">₹999<small>/month</small></div><p class="mu">For small teams.</p><ul><li>Up to 25 employees</li><li>Profiles &amp; documents</li><li>Leave management</li></ul><button class="btn o" data-plan="Starter|₹999">Choose Starter</button></div>
+<div class="card pop rv"><h3>Business</h3><div class="price">₹2,499<small>/month</small></div><p class="mu">For growing companies.</p><ul><li>Up to 200 employees</li><li>Attendance &amp; reports</li><li>Announcements</li></ul><button class="btn" data-plan="Business|₹2,499">Choose Business</button></div>
+<div class="card rv"><h3>Enterprise</h3><div class="price">₹6,999<small>/month</small></div><p class="mu">For large organizations.</p><ul><li>Unlimited employees</li><li>Analytics &amp; support</li><li>Super admin access</li></ul><button class="btn o" data-plan="Enterprise|₹6,999">Choose Enterprise</button></div></div></div></section>
+
+<!-- ===== TESTIMONIALS (sample) ===== -->
+<section id="testimonials"><div class="w"><div class="sh rv"><h2>What teams say</h2></div>
+<div class="grid">
+<div class="card rv"><div class="q">“</div><p>Document collection used to take weeks. Now new joiners upload everything on day one.</p><p class="mu" style="margin-top:14px"><b>Priya Raman</b><br>HR Manager</p></div>
+<div class="card rv"><div class="q">“</div><p>Approving leave and checking attendance in one place saves our managers hours every week.</p><p class="mu" style="margin-top:14px"><b>Arjun Mehta</b><br>Operations Head</p></div>
+<div class="card rv"><div class="q">“</div><p>I can see my leave balance and document status without emailing HR.</p><p class="mu" style="margin-top:14px"><b>Divya Nair</b><br>Software Engineer</p></div></div></div></section>
+
+<!-- ===== FAQ ===== -->
+<section id="faqs" style="background:var(--sf)"><div class="w" style="max-width:760px"><div class="sh rv"><h2>Frequently asked questions</h2></div>
+<details><summary>Who can use E-Pact?</summary><p>Employers and admins manage the organization. Employees get their own dashboard for documents, leave and attendance.</p></details>
+<details><summary>How do I get started?</summary><p>Sign up as an employer or employee, choose a plan, and complete payment through the secure gateway.</p></details>
+<details><summary>Which documents are supported?</summary><p>NDAs, offer letters, Aadhar cards, educational certificates, termination forms and more.</p></details>
+<details><summary>Is my data protected?</summary><p>Yes. See our Privacy Policy in the footer for how data is handled and protected.</p></details></div></section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact"><div class="w cg">
+<div class="rv"><h2>Connect with us</h2><p class="mu" style="margin-top:12px">Questions about plans, setup or support? Send a message and our team will reply.</p><p style="margin-top:20px"><b>Email:</b> <a href="mailto:support@e-pact.example">support@e-pact.example</a></p></div>
+<form class="card rv" id="cf" novalidate><label for="cn">Name</label><input id="cn" autocomplete="name"><span class="er"></span>
+<label for="ce">Email</label><input id="ce" type="email" autocomplete="email"><span class="er"></span>
+<label for="cm">Message</label><textarea id="cm" rows="4"></textarea><span class="er"></span>
+<button class="btn" style="margin-top:8px;width:100%">Send message</button><div id="cok"></div></form></div></section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer><div class="w"><div class="fg"><div><a class="logo" href="#home">E-Pact<span>.</span></a><p style="margin-top:10px;max-width:32ch">Simple, secure employee and employer management.</p></div>
+<div class="fl"><b style="color:#fff">Explore</b><a href="#about">About Us</a><a href="#modules">Modules</a><a href="#pricing">Pricing</a><a href="#faqs">FAQs</a></div>
+<div class="fl"><b style="color:#fff">Legal</b><button data-pol="privacy">Privacy Policy</button><button data-pol="emp">Terms for Employees</button><button data-pol="adm">Terms for Employers/Admins</button></div></div>
+<p class="cp">© 2026 E-Pact. All rights reserved.</p></div></footer>
+
+<dialog id="dlg"><button class="x" aria-label="Close" id="dx">×</button><div id="dc"></div></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
